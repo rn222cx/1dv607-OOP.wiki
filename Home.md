@@ -1,1 +1,1 @@
-For Swedish visit [körinstruktioner](Körinstruktioner) and for English visit []
+For Swedish visit [körinstruktioner](Körinstruktioner) and for English visit [Run Instructions](Run Instructions).
