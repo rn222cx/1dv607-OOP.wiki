@@ -1,1 +1,1 @@
-För svenska se [Körinstruktioner](Körinstruktioner).
+For Swedish visit [körinstruktioner](Körinstruktioner) and for English visit []
