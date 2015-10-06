@@ -1,4 +1,4 @@
-# Köranvisningar
+# Köranvisningar för workshop 2
 ## Öppna källkoden
 Öppna repot direkt i [Visual Studio](git-client://clone?repo=https%3A%2F%2Fgithub.com%2Frn222cx%2F1dv607-OOP), klona ner repot eller ladda ner det som en [zip-fil](https://github.com/rn222cx/1dv607-OOP/archive/master.zip). Rätt solution ligger under `1dv607-OOP\Workshop 2 - Design\source_code\`.
 ## Kör realese build
