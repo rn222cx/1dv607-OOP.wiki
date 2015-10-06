@@ -1,1 +1,1 @@
-For Swedish visit [körinstruktioner](Körinstruktioner) and for English visit [Run Instructions](Run Instructions).
+For Swedish go to [körinstruktioner](Körinstruktioner) and for English go to [Run Instructions](Run Instructions).
