@@ -1,0 +1,3 @@
+To implement the Soft 17 rule, we added a new class in the rules package that is connected to the interface IHitStrategy. As in the BasicHitStragtegy there is a method DoHit that checks if the dealer reached the score 17 and has an ace. If that is the case the method returns true which allows the dealer to make another hit. 
+
+To avoid duplication regarding the code for getting a card from the deck, show the card and give it to a player we created a new method in the Dealer class that handles all that. The method takes two parameters: Boolean determining if card is hidden or not and a Player object determining if the player is the dealer or a regular player. 
