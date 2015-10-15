@@ -4,4 +4,6 @@ We also added new rules for who wins the game. With the help of the interface IW
 
 To avoid duplication regarding the code for getting a card from the deck, show the card and give it to a player we created a new method in the Dealer class that handles all that. The method takes two parameters: Boolean determining if card is hidden or not and a Player object determining if the player is the dealer or a regular player. 
 
+To remove the bad dependency between controller and view we use an enum MenuValue that contains the different choices a player of the game can make (new game, hit, stand).
+
 
