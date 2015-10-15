@@ -6,4 +6,6 @@ To avoid duplication regarding the code for getting a card from the deck, show t
 
 To remove the bad dependency between controller and view we created the enum MenuValue that contains the different choices a player of the game can make (new game, hit, stand).
 
+With the help of the interface IBlackJackObserver our controller PlayGame can observ if the player has got a new card or not. If that is the case it sends a message to view to pause the game before the new card is displayed.
+
 
